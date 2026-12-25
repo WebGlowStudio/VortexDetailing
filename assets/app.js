@@ -82,7 +82,7 @@ function drawWater(){
     var wx0=Math.max(0,fx-W*.42);
     ctx.save();ctx.globalCompositeOperation='screen';
     var g=ctx.createLinearGradient(wx0,0,fx,0);
-    g.addColorStop(0,'rgba(180,215,230,0)');g.addColorStop(.75,'rgba(190,225,240,'+(0.10*wet)+')');g.addColorStop(1,'rgba(220,240,250,'+(0.16*wet)+')');
+    g.addColorStop(0,'rgba(180,215,230,0)');g.addColorStop(.7,'rgba(190,225,240,'+(0.08*wet)+')');g.addColorStop(.88,'rgba(215,238,250,'+(0.09*wet)+')');g.addColorStop(1,'rgba(220,240,250,0)');
     ctx.fillStyle=g;ctx.fillRect(wx0,0,fx-wx0,H);
     // fine glossy rivulets
     ctx.lineCap='round';
