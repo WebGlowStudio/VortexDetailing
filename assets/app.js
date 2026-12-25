@@ -94,9 +94,9 @@ function drawWater(){
   // pressurized flat-fan sheet: soft luminous band with mist ahead of it
   if(sweep&&front>=0&&front<=W+40*dpr){
     ctx.save();ctx.globalCompositeOperation='screen';
-    var sw=46*dpr,g2=ctx.createLinearGradient(front-sw,0,front+sw*.5,0);
-    g2.addColorStop(0,'rgba(200,230,245,0)');g2.addColorStop(.6,'rgba(220,242,252,.10)');g2.addColorStop(.85,'rgba(240,250,255,.20)');g2.addColorStop(1,'rgba(220,240,250,0)');
-    ctx.fillStyle=g2;ctx.fillRect(front-sw,0,sw*1.5,H);
+    var sw=50*dpr,g2=ctx.createLinearGradient(front-sw,0,front+sw,0);
+    g2.addColorStop(0,'rgba(200,230,245,0)');g2.addColorStop(.35,'rgba(220,242,252,.09)');g2.addColorStop(.52,'rgba(240,250,255,.19)');g2.addColorStop(.7,'rgba(225,244,252,.08)');g2.addColorStop(1,'rgba(220,240,250,0)');
+    ctx.fillStyle=g2;ctx.fillRect(front-sw,0,sw*2,H);
     var g3=ctx.createLinearGradient(front-30*dpr,0,front+130*dpr,0);
     g3.addColorStop(0,'rgba(205,232,245,0)');g3.addColorStop(.2,'rgba(205,232,245,.09)');g3.addColorStop(1,'rgba(205,232,245,0)');
     ctx.fillStyle=g3;ctx.fillRect(front-30*dpr,0,160*dpr,H);
